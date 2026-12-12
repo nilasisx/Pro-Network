@@ -49,7 +49,7 @@ If you enable **In-Game Ghost Alerts** in Settings and Android displays *"App wa
 2. **Allow Restricted Settings:** Tap **App Info** (or long-press the Pro Network app icon → **App info**), tap the **3-dot menu (`⋮`)** in the top-right corner → tap **Allow restricted settings**, and verify with your PIN or fingerprint.
 3. **Turn Overlay ON:** Return to **Display over other apps → Pro Network** and switch **Allow display over other apps** to **ON**.
 
-*(Note: Installing via USB using `adb install -r app-release.apk` skips Android's sideload Restricted Settings lock automatically.)*
+*(Note: Installing via USB using `adb install -r Pro Network v1.0.0.apk` skips Android's sideload Restricted Settings lock automatically.)*
 
 ---
 
