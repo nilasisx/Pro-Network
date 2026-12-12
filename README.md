@@ -28,6 +28,31 @@
 
 ---
 
+## Privacy & Safety Guarantees
+
+- **100% Local On-Device Operation:** The local `VpnService` firewall drops non-whitelisted background traffic directly on your phone. Zero user traffic is sent to any external VPN server.
+- **Zero Data Collection:** No analytics, no crash trackers, no ads, no accounts, and no telemetry leaves your device (network calls are only made on-demand when you run the optional DNS Benchmark or Pre-Match Ping Test).
+- **Minimal Permissions Only:** Uses scoped `<queries>` for launchable apps (instead of `QUERY_ALL_PACKAGES`), optional Precise Location only when you enable the 4G/5G Band Analyzer, and optional Overlay permission only if you enable In-Game Ghost Alerts.
+
+---
+
+## Installation & Setup Guide (Android 13–15)
+
+### 1. Google Play Protect "Scan App" Prompt
+Because **Pro Network** is distributed directly via GitHub Releases with an independent developer signature (`NilasisX`), Google Play Protect may prompt **"Scan app"** on your first sideloaded install:
+- Tap **Scan app** (or **Install anyway** if shown) so Google Play Protect can verify the APK checksum—this is normal for any newly released open-source APK outside Google Play Store.
+- You can inspect the entire source code in this repository or compile the APK yourself from source.
+
+### 2. Fixing "Display over other apps" (Android 13/14/15 Restricted Settings)
+If you enable **In-Game Ghost Alerts** in Settings and Android displays *"App was denied access / Restricted setting"* with a grayed-out toggle:
+1. **Trigger the restriction once:** Tap **Overlay** in Pro Network Settings (or go to *Settings → Apps → Special app access → Display over other apps → Pro Network*) and tap the disabled toggle so the warning appears, then tap **OK**.
+2. **Allow Restricted Settings:** Tap **App Info** (or long-press the Pro Network app icon → **App info**), tap the **3-dot menu (`⋮`)** in the top-right corner → tap **Allow restricted settings**, and verify with your PIN or fingerprint.
+3. **Turn Overlay ON:** Return to **Display over other apps → Pro Network** and switch **Allow display over other apps** to **ON**.
+
+*(Note: Installing via USB using `adb install -r app-release.apk` skips Android's sideload Restricted Settings lock automatically.)*
+
+---
+
 ## Architecture
 
 ```text
